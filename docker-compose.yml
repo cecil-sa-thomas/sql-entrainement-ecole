@@ -1,0 +1,10 @@
+services:
+  postgres:
+    image: postgres
+    container_name: mon-postgres
+    environment:
+      POSTGRES_USER: cecil
+      POSTGRES_PASSWORD: motdepasse
+      POSTGRES_DB: formation
+    ports:
+      - "5432:5432"
