@@ -21,7 +21,8 @@ INSERT INTO etudiants (nom, prenom, date_naissance, email) VALUES
 ('Faure', 'Manon', '2001-09-27', 'manon.faure@mail.com'),
 ('Girard', 'Axel', '2000-04-03', 'axel.girard@mail.com'),
 ('Chevalier', 'Lucie', '2002-07-11', 'lucie.chevalier@mail.com'),
-('Morin', 'Romain', '2001-12-19', 'romain.morin@mail.com');
+('Morin', 'Romain', '2001-12-19', 'romain.morin@mail.com'),
+('test', 'Etudiant','2001-01-01','test-etudiant@mail.com');
 
 INSERT INTO cours (nom, description, id_professeur) VALUES
 ('SQL avancé', 'Requêtes complexes et optimisation', 1),

@@ -6,5 +6,11 @@ services:
       POSTGRES_USER: cecil
       POSTGRES_PASSWORD: motdepasse
       POSTGRES_DB: formation
+      PGDATA: /var/lib/postgresql/data
     ports:
       - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+volumes:
+  postgres_data:

@@ -68,8 +68,9 @@ join notes on notes.id_cours = cours.id
 group by professeurs.nom, professeurs.prenom, cours.nom
 order by moyenne desc limit 1;
 
-SELECT COUNT(*) FROM etudiants
-SELECT COUNT(DISTINCT id_etudiant) FROM inscriptions
+SELECT COUNT(*) FROM etudiants;
+
+SELECT COUNT(DISTINCT id_etudiant) FROM inscriptions;
 
 SELECT etudiants.id, etudiants.nom, etudiants.prenom, inscriptions.id_etudiant
 from etudiants
